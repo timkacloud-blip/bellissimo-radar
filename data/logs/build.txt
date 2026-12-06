@@ -1,21 +1,21 @@
-ads 851 active 195 thumbs 753 insights 13 dates ['2026-10-22', '2026-10-23', '2026-10-24', '2026-10-25', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-10-31', '2026-11-01', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-08', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-14', '2026-11-15', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28', '2026-11-29', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-04', '2026-12-05']
-journal 252 events; 149 high
+ads 851 active 192 thumbs 753 insights 13 dates ['2026-10-22', '2026-10-23', '2026-10-24', '2026-10-25', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-10-31', '2026-11-01', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-08', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-14', '2026-11-15', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28', '2026-11-29', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-04', '2026-12-05', '2026-12-06']
+journal 253 events; 150 high
 _site:
-total 2288
-drwxr-xr-x  3 runner runner    4096 Dec  5 02:01 .
-drwxr-xr-x 12 runner runner    4096 Dec  5 02:01 ..
--rw-r--r--  1 runner runner       0 Dec  5 02:01 .nojekyll
--rw-r--r--  1 runner runner   66954 Dec  5 02:01 app.js
-drwxr-xr-x  2 runner runner    4096 Dec  5 02:01 data
--rw-r--r--  1 runner runner   49926 Dec  5 02:01 index.html
--rw-r--r--  1 runner runner   57176 Dec  5 02:01 mentions.js
--rw-r--r--  1 runner runner  458383 Dec  5 02:01 mentions_data.json
--rw-r--r--  1 runner runner 1690492 Dec  5 02:01 mentions_feed.json
+total 2320
+drwxr-xr-x  3 runner runner    4096 Dec  6 01:07 .
+drwxr-xr-x 12 runner runner    4096 Dec  6 01:06 ..
+-rw-r--r--  1 runner runner       0 Dec  6 01:07 .nojekyll
+-rw-r--r--  1 runner runner   66954 Dec  6 01:06 app.js
+drwxr-xr-x  2 runner runner    4096 Dec  6 01:06 data
+-rw-r--r--  1 runner runner   49926 Dec  6 01:07 index.html
+-rw-r--r--  1 runner runner   57176 Dec  6 01:06 mentions.js
+-rw-r--r--  1 runner runner  472644 Dec  6 01:06 mentions_data.json
+-rw-r--r--  1 runner runner 1704863 Dec  6 01:06 mentions_feed.json
 
 _site/data:
-total 9644
-drwxr-xr-x 2 runner runner    4096 Dec  5 02:01 .
-drwxr-xr-x 3 runner runner    4096 Dec  5 02:01 ..
--rw-r--r-- 1 runner runner 1058596 Dec  5 02:01 comp.json
--rw-r--r-- 1 runner runner  104101 Dec  5 02:01 journal.json
--rw-r--r-- 1 runner runner 8698050 Dec  5 02:01 thumbs.json
+total 9648
+drwxr-xr-x 2 runner runner    4096 Dec  6 01:06 .
+drwxr-xr-x 3 runner runner    4096 Dec  6 01:07 ..
+-rw-r--r-- 1 runner runner 1063118 Dec  6 01:06 comp.json
+-rw-r--r-- 1 runner runner  104665 Dec  6 01:06 journal.json
+-rw-r--r-- 1 runner runner 8698050 Dec  6 01:06 thumbs.json
