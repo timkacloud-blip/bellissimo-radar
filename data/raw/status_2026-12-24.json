@@ -1,0 +1,23 @@
+{
+ "ios": {
+  "ok": true,
+  "msg": "11 прил., чарт 25",
+  "at": "23:46"
+ },
+ "play": {
+  "ok": true,
+  "msg": "11 прил.",
+  "at": "23:46"
+ },
+ "tg": {
+  "ok": true,
+  "msg": "evos:14.6K/16 uzum:23.6K/14 safia:9.55K/17",
+  "at": "23:46"
+ },
+ "adlib": {
+  "ok": true,
+  "msg": "kfc:4/4 evos:8/7 oqtepa:44/38 dodo:72/72 maxway:3/3 uzum:92/80 bellissimo:38/33 sariqbola:76/56 hardees:0/0 safia:19/19",
+  "at": "04:52",
+  "by": "server"
+ }
+}
